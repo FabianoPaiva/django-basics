@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Funcionario, Eduardo, Dominique, Kassiooo, Heroi_Vicente, Diego, Rayanne
+from .models import Funcionario, Eduardo, Dominique, Kassiooo, Heroi_Vicente, Diego, Rayanne, Fabiano
 # Register your models here.
 
 @admin.register(Funcionario)
@@ -28,3 +28,7 @@ class DominiqueAdmin(admin.ModelAdmin):
 @admin.register(Heroi_Vicente)
 class HeroiVicenteAdmin(admin.ModelAdmin):
     list_display = ('superpoder', 'nivel')
+
+@admin.register(Fabiano)
+class FabianoAdmin(admin.ModelAdmin):
+    list_display = ('habilidades', 'experiencia')           

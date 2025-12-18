@@ -118,3 +118,10 @@ class Diego(Pessoa):
     
     def __str__(self):
         return self.nome
+
+class Fabiano(Pessoa):
+    habilidades = models.TextField(max_length=500)
+    experiencia = models.IntegerField(help_text='Anos de experiência')
+    
+    def __str__(self):
+        return self.habilidades         
